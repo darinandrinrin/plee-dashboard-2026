@@ -25,7 +25,7 @@ st.markdown("""
 """, unsafe_allow_html=True)
 
 # --- 2. DATA LOADING ---
-SHEET_ID = "1iEZJ3J_aAQiO79RA3fr_yOyw5Q7HbX93CYepKP8EvsA"
+SHEET_ID = "xxxxx"
 TAB_PROJECTS = "Projects_Master"
 TAB_LOGS = "Weekly_Logs"
 
@@ -246,4 +246,5 @@ else:
     with st.expander("📜 View History Logs"):
         h_cols = ['Date', 'Wrap Up (Last Week)', 'Issues / Risks']
         valid_h = [c for c in h_cols if c in proj_logs.columns]
+
         st.dataframe(proj_logs[valid_h], use_container_width=True, hide_index=True)
